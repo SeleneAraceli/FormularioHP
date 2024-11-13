@@ -1,0 +1,96 @@
+﻿/* Wrapping element */
+/* Set some basic padding to keep content from hitting the edges */
+.body-content {
+    margin-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Set widths on the form inputs since otherwise they're 100% wide */
+input,
+select,
+textarea {
+    max-width: 280px;
+}
+
+.myBody {
+    background-color: darkblue;
+    font-family: 'Times New Roman';
+    color: white;
+}
+
+.h1 {
+    background-color: blue;
+    font-family:Arial;
+    color:white;
+    font-size:75%;
+}
+
+.li {
+    display: inline;
+}
+
+.tittle{
+    font-size:250%;
+    text-align:center;
+}
+
+.container {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+.textbox {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: 20px; /* Establece la altura de los textbox */
+    margin-left:40%;
+}
+
+.textboxEdad {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: 20px; /* Establece la altura de los textbox */
+    margin-left: 41.5%;
+}
+
+.txtCurso {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: 20px; /* Establece la altura de los textbox */
+    margin-left: 30%;
+}
+
+.txtMail {
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: 20px; /* Establece la altura de los textbox */
+    margin-left: 35.5%;
+}
+
+.form-group {
+    display: flex;
+    width: 100%; /* Ajusta el ancho según sea necesario */
+    margin-bottom: 10px; /* Espacio entre cada grupo */
+}
+
+.label {
+    margin-right: 10px; /* Separa el label del input */
+}
+
+.input {
+    width: 200px; /* Ajusta el ancho del input según sea necesario */
+}
+
+.button{
+    align-items:end;
+    margin-left: 40%;
+}
+
+label1{
+    scroll-margin-left:initial;
+}
+
+/* Responsive: Portrait tablets and up */
+@media screen and (min-width: 768px) {
+    .body-content {
+        padding: 0;
+    }
+}
