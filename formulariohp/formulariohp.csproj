@@ -117,7 +117,6 @@
     <Content Include="Content\bootstrap.rtl.min.css" />
     <Content Include="Content\Site.css" />
     <Content Include="favicon.ico" />
-    <Content Include="formularioPrueba.aspx" />
     <Content Include="Global.asax" />
     <Content Include="Restricted\Home.aspx" />
     <Content Include="Restricted\Inscripciones.aspx" />
@@ -185,13 +184,6 @@
   <ItemGroup>
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="App_Start\RouteConfig.cs" />
-    <Compile Include="formularioPrueba.aspx.cs">
-      <DependentUpon>formularioPrueba.aspx</DependentUpon>
-      <SubType>ASPXCodeBehind</SubType>
-    </Compile>
-    <Compile Include="formularioPrueba.aspx.designer.cs">
-      <DependentUpon>formularioPrueba.aspx</DependentUpon>
-    </Compile>
     <Compile Include="Global.asax.cs">
       <DependentUpon>Global.asax</DependentUpon>
     </Compile>

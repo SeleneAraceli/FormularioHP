@@ -23,11 +23,23 @@ textarea {
     background-color: blue;
     font-family:Arial;
     color:white;
-    font-size:75%;
+    font-size:75px;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
 }
 
 .li {
     display: inline;
+    color: white;
+}
+
+p{
+    text-align: center;
+    font-size: 30px;
+    background-color: blue;
 }
 
 .tittle{
@@ -86,6 +98,10 @@ textarea {
 
 label1{
     scroll-margin-left:initial;
+}
+
+a{
+    color: white;
 }
 
 /* Responsive: Portrait tablets and up */
