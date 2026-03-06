@@ -43,8 +43,12 @@ p{
 }
 
 .tittle{
-    font-size:250%;
+    font-size:75px;
     text-align:center;
+    margin: 0px 0px 8px;
+    font-family: Arial;
+    background-color: #0000ff;
+
 }
 
 .container {
@@ -83,10 +87,6 @@ p{
     margin-bottom: 10px; /* Espacio entre cada grupo */
 }
 
-.label {
-    margin-right: 10px; /* Separa el label del input */
-}
-
 .input {
     width: 200px; /* Ajusta el ancho del input según sea necesario */
 }
@@ -96,12 +96,29 @@ p{
     margin-left: 40%;
 }
 
-label1{
-    scroll-margin-left:initial;
+label1 {
+    scroll-margin-left: initial;
 }
 
 a{
     color: white;
+}
+
+.textbox {
+    width: 250px;
+    display: block;
+    margin-bottom: 0.5%;
+}
+
+.label {
+    margin-right: 10px; /* Separa el label del input */
+    width: 180px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
 }
 
 /* Responsive: Portrait tablets and up */
