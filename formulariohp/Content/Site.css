@@ -94,6 +94,7 @@ p{
 .button{
     align-items:end;
     margin-left: 40%;
+    margin-top: 40px;
 }
 
 label1 {
@@ -119,6 +120,10 @@ a{
     display: flex;
     align-items: center;
     margin-bottom: 10px;
+}
+
+.contacto {
+    margin-bottom: 15px;
 }
 
 /* Responsive: Portrait tablets and up */
