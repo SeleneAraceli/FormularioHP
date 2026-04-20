@@ -23,16 +23,32 @@ textarea {
     background-color: blue;
     font-family:Arial;
     color:white;
-    font-size:75%;
+    font-size:75px;
+    text-align: center;
+}
+
+h2{
+    text-align: center;
 }
 
 .li {
     display: inline;
+    color: white;
+}
+
+p{
+    text-align: center;
+    font-size: 30px;
+    background-color: blue;
 }
 
 .tittle{
-    font-size:250%;
+    font-size:75px;
     text-align:center;
+    margin: 0px 0px 8px;
+    font-family: Arial;
+    background-color: #0000ff;
+
 }
 
 .container {
@@ -71,10 +87,6 @@ textarea {
     margin-bottom: 10px; /* Espacio entre cada grupo */
 }
 
-.label {
-    margin-right: 10px; /* Separa el label del input */
-}
-
 .input {
     width: 200px; /* Ajusta el ancho del input según sea necesario */
 }
@@ -82,10 +94,36 @@ textarea {
 .button{
     align-items:end;
     margin-left: 40%;
+    margin-top: 40px;
 }
 
-label1{
-    scroll-margin-left:initial;
+label1 {
+    scroll-margin-left: initial;
+}
+
+a{
+    color: white;
+}
+
+.textbox {
+    width: 250px;
+    display: block;
+    margin-bottom: 0.5%;
+}
+
+.label {
+    margin-right: 10px; /* Separa el label del input */
+    width: 180px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.contacto {
+    margin-bottom: 15px;
 }
 
 /* Responsive: Portrait tablets and up */

@@ -18,10 +18,10 @@
     <form id="form1" runat="server">
         <div>
             <ul>
-                <li class="li"><a href="default.asp">Home</a></li>
-                <li class="li"><a href="news.asp">News</a></li>
-                <li class="li"><a href="contact.asp">Contact</a></li>
-                <li class="li"><a href="about.asp">About</a></li>
+                <li class="li"><a href="Home.aspx">| Home |</a></li>          
+                <li class="li"><a href="Contacto.aspx">Contacto |</a></li>
+                <li class="li"><a href="Inscripciones.aspx">Inscripciones |</a></li>
+                 <li class="li"><a href="AcercaDe.aspx">Acerca de |</a></li>
             </ul>
             <div class="collapse navbar-collapse" id="navbarSupportedContent">
                 <ul class="navbar-nav mr-auto">
