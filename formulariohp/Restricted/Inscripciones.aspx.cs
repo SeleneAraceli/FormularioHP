@@ -16,12 +16,9 @@ namespace formulariohp.Restricted
 
         protected void btnEnviar_Click(object sender, EventArgs e)
         {
-           
-        }
+            if (!Page.IsValid) return;
 
-        protected void btnEnviar_Click1(object sender, EventArgs e)
-        {
-            lblMensaje.Text = "Datos guardados";
+            lblMensaje.Text = "Datos guardados.Curso elegido: " + ddlCurso.SelectedItem.Text;
         }
     }
 }
