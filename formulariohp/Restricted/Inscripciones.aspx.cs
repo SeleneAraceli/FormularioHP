@@ -14,7 +14,7 @@ namespace formulariohp.Restricted
 
         }
 
-        protected void btnEnviar_Click1(object sender, EventArgs e)
+        protected void btnEnviar_Click(object sender, EventArgs e)
         {
             if (!Page.IsValid) return;
 

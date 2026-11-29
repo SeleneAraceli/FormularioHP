@@ -1,7 +1,6 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Restricted/MasterPage.Master" AutoEventWireup="true" CodeBehind="Inscripciones.aspx.cs" Inherits="formulariohp.Restricted.Inscripciones" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <link href="../Content/Site.css" rel="stylesheet" />
     <div class="col-lg-12 tittle">
     <asp:Label ID="lblTittle" runat="server" Text="HappyProgrammer"></asp:Label>
     </div>
@@ -60,7 +59,7 @@
                     ForeColor="Red" Display="Dynamic"></asp:RegularExpressionValidator>
             </div>
             <div class="col-lg-12">
-                <asp:Button ID="btnEnviar" runat="server" Text="Enviar" CssClass="button" OnClick="btnEnviar_Click1" />
+                <asp:Button ID="btnEnviar" runat="server" Text="Enviar" CssClass="button" OnClick="btnEnviar_Click" />
             </div>
             <div class="col-lg-12">
                 <asp:Label ID="lblMensaje" runat="server" Text=""></asp:Label>
