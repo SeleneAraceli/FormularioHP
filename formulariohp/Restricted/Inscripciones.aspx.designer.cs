@@ -123,13 +123,13 @@ namespace formulariohp.Restricted
         protected global::System.Web.UI.WebControls.Label lblCurso;
 
         /// <summary>
-        /// Control txtCurso.
+        /// Control ddlCurso.
         /// </summary>
         /// <remarks>
         /// Campo generado automáticamente.
         /// Para modificarlo, mueva la declaración del campo del archivo del diseñador al archivo de código subyacente.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtCurso;
+        protected global::System.Web.UI.WebControls.DropDownList ddlCurso;
 
         /// <summary>
         /// Control rfvCurso.

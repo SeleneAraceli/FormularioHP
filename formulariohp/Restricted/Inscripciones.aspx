@@ -35,10 +35,17 @@
             </div>
             <div class="col-lg-12 fila">
                 <asp:Label ID="lblCurso" runat="server" Text="Curso que desea realizar" CssClass="label"></asp:Label>
-                <asp:TextBox ID="txtCurso" runat="server" CssClass="textbox"></asp:TextBox>
-                <asp:RequiredFieldValidator ID="rfvCurso" runat="server"
-                    ControlToValidate="txtCurso" ErrorMessage="Indicá el curso"
-                    ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
+    <asp:DropDownList ID="ddlCurso" runat="server" CssClass="textbox">
+        <asp:ListItem Text="-- Seleccioná un curso --" Value=""></asp:ListItem>
+        <asp:ListItem Text="Fullstack .NET" Value="Fullstack.NET"></asp:ListItem>
+        <asp:ListItem Text="Angular" Value="Angular"></asp:ListItem>
+        <asp:ListItem Text="API .NET" Value="API.NET"></asp:ListItem>
+        <asp:ListItem Text=".NET con C#" Value="NET con C#"></asp:ListItem>
+        </asp:DropDownList>
+        <asp:RequiredFieldValidator ID="rfvCurso" runat="server"    
+            ControlToValidate="ddlCurso" InitialValue=""
+            ErrorMessage="Seleccioná un curso"
+            ForeColor="Red" Display="Dynamic"></asp:RequiredFieldValidator>
             </div>
             <div class="col-lg-12 fila">
                 <asp:Label ID="lblMail" runat="server" Text="Ingrese su mail" CssClass="label"></asp:Label>

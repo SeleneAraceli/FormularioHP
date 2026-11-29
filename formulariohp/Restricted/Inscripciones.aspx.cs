@@ -18,7 +18,7 @@ namespace formulariohp.Restricted
         {
             if (!Page.IsValid) return;
 
-            lblMensaje.Text = "Datos guardados";
+            lblMensaje.Text = "Datos guardados.Curso elegido: " + ddlCurso.SelectedItem.Text;
         }
     }
 }
